@@ -1,3 +1,3 @@
 # Contents:
 
-(https://github.com/pincesCPU987/gamez/wiki/Loading-GameZ)[Loading GameZ]
+[Loading GameZ](https://github.com/pincesCPU987/gamez/wiki/Loading-GameZ)
